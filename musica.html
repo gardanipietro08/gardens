@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Musica - Pietro Gardani</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f8f9fa;
+      color: #202122;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #ffffff;
+      border-bottom: 1px solid #a2a9b1;
+      padding: 20px 0 0 0;
+    }
+
+    header h1 {
+      max-width: 1000px;
+      margin: 0 auto 15px auto; 
+      font-size: 2em;
+      color: #000;
+      padding-left: 10px; 
+    }
+
+    nav {
+      background-color: #fff;
+      border-top: 1px solid #a2a9b1;
+      padding: 10px 0;
+    }
+
+    .nav-container {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: flex;
+      gap: 10px;
+      padding: 0 10px;
+    }
+
+    .nav-container button {
+      background-color: #ffffff;
+      border: 1px solid #a2a9b1;
+      border-radius: 5px;
+      padding: 8px 15px;
+      font-size: 0.95em;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      color: #202122;
+    }
+
+    .nav-container button:hover {
+      transform: scale(1.08);
+      background-color: #e9ecef;
+    }
+
+    .nav-container button:active {
+      transform: scale(1.02);
+      background-color: #dfe2e5;
+    }
+
+    button.active {
+      background-color: #e0e0e0;
+      border: 1px solid #bbb;
+      font-weight: normal;
+    }
+
+    main {
+      display: flex;
+      max-width: 1000px;
+      margin: 20px auto 80px auto;
+      gap: 20px;
+      padding: 0 10px;
+    }
+
+    article {
+      flex: 3;
+      background-color: #f8f9fa;
+      padding: 10px;
+    }
+
+    aside {
+      flex: 1;
+      background-color: #fff;
+      border: 1px solid #a2a9b1;
+      border-radius: 5px;
+      padding: 10px;
+      font-size: 0.9em;
+      height: fit-content;
+    }
+
+    aside img {
+      width: 100%;
+      border-radius: 5px;
+      margin-bottom: 1px;
+    }
+
+    aside p {
+      margin: 6px 0;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #a2a9b1;
+    }
+
+    aside p:last-child {
+      border-bottom: none;
+    }
+
+    h2 {
+      border-bottom: 1px solid #a2a9b1;
+      padding-bottom: 5px;
+    }
+
+    article p {
+      text-align: justify;
+      line-height: 1.6;
+    }
+
+    aside p {
+      text-align: left;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.8em;
+      color: #555;
+      padding: 20px;
+      border-top: 1px solid #a2a9b1;
+      background-color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>La Musica</h1>
+  <nav>
+    <div class="nav-container">
+      <button onclick="window.location.href='paginaweb.html'">Pagina principale</button>
+      <button onclick="window.location.href='calistenichs.html'">Calistenichs</button>
+      <button class="active" onclick="window.location.href='musica.html'">Musica</button>
+      <button onclick="window.location.href='automobili.html'">Automobili</button>
+      <button onclick="window.location.href='cibo.html'">Cibo</button>
+      <button onclick="window.location.href='contatti.html'">Contattami</button>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <article>
+    <h2>Introduzione</h2>
+    <p>
+      La musica è una delle più grandi passioni di Pietro. Fin da piccolo ha sempre trovato in essa una fonte di energia e ispirazione, un modo per esprimere emozioni e connettersi con se stesso. 
+      La sua curiosità lo ha portato a esplorare diversi generi, ma è nel <strong>rap</strong> e nell’<strong>hip hop</strong> che ha trovato la sua identità musicale.
+    </p>
+
+    <h2>Generi preferiti</h2>
+    <p>
+      Pietro è particolarmente affascinato dal rap e dall’hip hop, generi che considera sinceri e diretti, capaci di raccontare esperienze di vita reale con parole autentiche. 
+      Gli piace l’idea che ogni artista possa usare la propria voce per trasmettere messaggi, emozioni e motivazioni.
+    </p>
+
+    <h2>Artisti internazionali</h2>
+    <p>
+      Tra gli artisti che ascolta più spesso ci sono <strong>Drake</strong> e <strong>Travis Scott</strong>, due pilastri del panorama mondiale. 
+      Di Drake ammira la capacità di mescolare rime introspettive e sonorità moderne, mentre di Travis Scott apprezza l’originalità e la forza dei suoi suoni. 
+      Le loro canzoni accompagnano spesso i momenti di relax o di riflessione di Pietro.
+    </p>
+
+    <h2>Scena italiana</h2>
+    <p>
+      Anche la musica italiana occupa un posto speciale nei suoi ascolti. 
+      <strong>Capo Plaza</strong> è tra i suoi preferiti per lo stile deciso e l’attitudine autentica, capace di unire melodia e ritmo urbano. 
+      Pietro considera la scena rap italiana in costante crescita, con artisti che stanno portando il genere a livelli sempre più alti.
+    </p>
+
+    <h2>Impatto personale</h2>
+    <p>
+      Per Pietro la musica è molto più che un semplice passatempo: è un linguaggio universale. 
+      L’ascolto di brani diversi lo aiuta a riflettere, a trovare calma o motivazione nei momenti più intensi. 
+      Oltre ad ascoltare, si diverte anche a sperimentare con l’<strong>editing audio</strong>, immaginando un giorno di scrivere un brano tutto suo.
+    </p>
+
+    <h2>Conclusione</h2>
+    <p>
+      La musica, con la sua varietà di suoni, parole e significati, rappresenta per lui una compagna costante. 
+      È ciò che gli permette di connettersi con emozioni profonde e di trovare ispirazione quotidiana in ogni nota e ritmo che ascolta.
+    </p>
+  </article>
+
+  <aside>
+    <h3>Artisti preferiti</h3>
+
+    <img src="Drake-1.jpg" alt="Drake">
+    <p><strong>Drake</strong> — nato a Toronto nel 1986, è uno degli artisti rap e R&B più influenti al mondo. 
+      Con il suo stile versatile e testi introspettivi, ha ridefinito i confini del genere e vinto numerosi premi internazionali.</p>
+
+    <img src="4c81cf_b006fad6a7d949d79ea5a38ae36af4ea~mv2.avif" alt="Travis Scott">
+    <p><strong>Travis Scott</strong> — rapper e produttore texano nato nel 1991, conosciuto per le sue produzioni innovative e l'energia dei suoi live. 
+      Il suo album “Astroworld” è considerato uno dei migliori progetti hip hop dell’ultimo decennio.</p>
+
+    <img src="channels4_profile.jpg" alt="Capo Plaza">
+    <p><strong>Capo Plaza</strong> — nato a Salerno nel 1998, è uno dei principali rappresentanti del rap italiano contemporaneo.</p>
+  </aside>
+</main>
+
+<footer>
+  © 2025 - Pagina informativa sulla Musica | Stile ispirato a Wikipedia
+</footer>
+
+</body>
+</html>

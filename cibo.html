@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cibo - Pietro Gardani</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f8f9fa;
+      color: #202122;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #ffffff;
+      border-bottom: 1px solid #a2a9b1;
+      padding: 20px 0 0 0;
+    }
+
+    header h1 {
+      max-width: 1000px;
+      margin: 0 auto 15px auto; 
+      font-size: 2em;
+      color: #000;
+      padding-left: 10px; 
+    }
+
+    nav {
+      background-color: #fff;
+      border-top: 1px solid #a2a9b1;
+      padding: 10px 0;
+    }
+
+    .nav-container {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: flex;
+      gap: 10px;
+      padding: 0 10px;
+    }
+
+    .nav-container button {
+      background-color: #ffffff;
+      border: 1px solid #a2a9b1;
+      border-radius: 5px;
+      padding: 8px 15px;
+      font-size: 0.95em;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      color: #202122;
+    }
+
+    .nav-container button:hover {
+      transform: scale(1.08);
+      background-color: #e9ecef;
+    }
+
+    .nav-container button:active {
+      transform: scale(1.02);
+      background-color: #dfe2e5;
+    }
+
+    button.active {
+      background-color: #e0e0e0;
+      border: 1px solid #bbb;
+      font-weight: normal;
+    }
+
+    main {
+      display: flex;
+      max-width: 1000px;
+      margin: 20px auto 80px auto;
+      gap: 20px;
+      padding: 0 10px;
+    }
+
+    article {
+      flex: 3;
+      background-color: #f8f9fa;
+      padding: 10px;
+    }
+
+    aside {
+      flex: 1;
+      background-color: #fff;
+      border: 1px solid #a2a9b1;
+      border-radius: 5px;
+      padding: 10px;
+      font-size: 0.9em;
+      height: fit-content;
+    }
+
+    aside img {
+      width: 100%;
+      border-radius: 5px;
+      margin-bottom: 4px;
+    }
+
+    aside p {
+      margin: 6px 0;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #a2a9b1;
+    }
+
+    aside p:last-child {
+      border-bottom: none;
+    }
+
+    h2 {
+      border-bottom: 1px solid #a2a9b1;
+      padding-bottom: 5px;
+    }
+
+    article p {
+      text-align: justify;
+      line-height: 1.6;
+    }
+
+    aside p {
+      text-align: left;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.8em;
+      color: #555;
+      padding: 20px;
+      border-top: 1px solid #a2a9b1;
+      background-color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Il Cibo</h1>
+  <nav>
+    <div class="nav-container">
+      <button onclick="window.location.href='paginaweb.html'">Pagina principale</button>
+      <button onclick="window.location.href='calistenichs.html'">Calistenichs</button>
+      <button onclick="window.location.href='musica.html'">Musica</button>
+      <button onclick="window.location.href='automobili.html'">Automobili</button>
+      <button class="active" onclick="window.location.href='cibo.html'">Cibo</button>
+      <button onclick="window.location.href='contatti.html'">Contattami</button>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <article>
+    <h2>Passione per il Cibo</h2>
+    <p>
+      Il <strong>cibo</strong> è una delle passioni più autentiche e universali di Pietro. Sin da piccolo ha sempre mostrato curiosità verso i sapori, le tradizioni culinarie e la preparazione dei piatti. 
+      Per lui, mangiare non è solo una necessità, ma una vera e propria <em>esperienza sensoriale</em> capace di unire persone e culture diverse.
+    </p>
+
+    <h2>Gusti e preferenze</h2>
+    <p>
+      Tra i piatti che più ama spiccano la <strong>pasta alla carbonara</strong>, la <strong>pizza napoletana</strong> e le <strong>lasagne</strong>, 
+      simboli della cucina italiana più tradizionale. Tuttavia, è anche affascinato dalle cucine internazionali, in particolare quella <strong>giapponese</strong> e quella <strong>messicana</strong>, 
+      che riescono a combinare sapori intensi e presentazioni artistiche.
+    </p>
+
+    <h2>Il valore della cucina</h2>
+    <p>
+      Pietro considera la cucina una forma d’arte: un modo per esprimere la propria creatività attraverso la scelta degli ingredienti, la cura dei dettagli e la presentazione finale. 
+      Ogni piatto racconta una storia e riflette la cultura e l’identità di chi lo prepara.  
+    </p>
+
+    <h2>Condivisione e convivialità</h2>
+    <p>
+      Uno degli aspetti che più apprezza del cibo è la sua capacità di creare <strong>momenti di condivisione</strong>. 
+      Che si tratti di una cena tra amici o di un pranzo in famiglia, per Pietro il cibo è un linguaggio universale che unisce, fa sorridere e fa sentire a casa.  
+    </p>
+
+    <h2>Un futuro da esplorare</h2>
+    <p>
+      In futuro vorrebbe approfondire il mondo della cucina gourmet e imparare tecniche professionali, magari frequentando corsi di cucina o sperimentando ricette innovative. 
+      La sua passione per il cibo, infatti, non è solo legata al gusto, ma anche al desiderio di scoprire e migliorarsi continuamente.  
+    </p>
+  </article>
+
+  <aside>
+    <h3>Piatti e curiosità</h3>
+    <img src="Traditional-Spaghetti-alla-Carbonara_1131611747132.jpg" alt="Pasta alla carbonara">
+    <p><strong>Pasta alla carbonara</strong> – Un classico della cucina romana, preparata con uova, guanciale, pecorino e pepe nero.</p>
+
+    <img src="vegetariansushi_thumbnail.jpg" alt="Sushi giapponese">
+    <p><strong>Sushi</strong> – Simbolo della cucina giapponese, rappresenta equilibrio, freschezza e attenzione al dettaglio.</p>
+  </aside>
+</main>
+
+<footer>
+  © 2025 - Pagina informativa sul Cibo | Stile ispirato a Wikipedia
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contattami - Pietro Gardani</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f8f9fa;
+      color: #202122;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #ffffff;
+      border-bottom: 1px solid #a2a9b1;
+      padding: 20px 0 0 0;
+    }
+
+    header h1 {
+      max-width: 1000px;
+      margin: 0 auto 15px auto;
+      font-size: 2em;
+      color: #000;
+      padding-left: 10px;
+    }
+
+    nav {
+      background-color: #fff;
+      border-top: 1px solid #a2a9b1;
+      padding: 10px 0;
+    }
+
+    .nav-container {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: flex;
+      gap: 10px;
+      padding: 0 10px;
+    }
+
+    .nav-container button {
+      background-color: #ffffff;
+      border: 1px solid #a2a9b1;
+      border-radius: 5px;
+      padding: 8px 15px;
+      font-size: 0.95em;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      color: #202122;
+    }
+
+    .nav-container button:hover {
+      transform: scale(1.08);
+      background-color: #e9ecef;
+    }
+
+    .nav-container button:active {
+      transform: scale(1.02);
+      background-color: #dfe2e5;
+    }
+
+    button.active {
+      background-color: #e0e0e0;
+      border: 1px solid #bbb;
+      font-weight: normal;
+    }
+
+    main {
+      display: flex;
+      max-width: 1000px;
+      margin: 20px auto 80px auto;
+      gap: 20px;
+      padding: 0 10px;
+    }
+
+    article {
+      flex: 3;
+      background-color: #f8f9fa;
+      padding: 10px;
+    }
+
+    article h2 {
+      border-bottom: 1px solid #a2a9b1;
+      padding-bottom: 5px;
+    }
+
+    article p {
+      text-align: justify;
+      line-height: 1.6;
+    }
+
+    form {
+      margin-top: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    input, textarea {
+      padding: 8px;
+      border: 1px solid #a2a9b1;
+      border-radius: 5px;
+      font-size: 0.95em;
+      width: 100%;
+    }
+
+    button[type="submit"] {
+      background-color: #ffffff;
+      border: 1px solid #a2a9b1;
+      border-radius: 5px;
+      padding: 8px 15px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      align-self: flex-start;
+    }
+
+    button[type="submit"]:hover {
+      background-color: #e9ecef;
+      transform: scale(1.03);
+    }
+
+    aside {
+      flex: 1;
+      background-color: #fff;
+      border: 1px solid #a2a9b1;
+      border-radius: 5px;
+      padding: 10px;
+      font-size: 0.9em;
+      height: fit-content;
+    }
+
+    aside img {
+      width: 100%;
+      border-radius: 5px;
+      margin-bottom: 1px;
+    }
+
+    aside p {
+      margin: 6px 0;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #a2a9b1;
+    }
+
+    aside p:last-child {
+      border-bottom: none;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.8em;
+      color: #555;
+      padding: 20px;
+      border-top: 1px solid #a2a9b1;
+      background-color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Contatti</h1>
+  <nav>
+    <div class="nav-container">
+      <button onclick="window.location.href='paginaweb.html'">Pagina principale</button>
+      <button onclick="window.location.href='calistenichs.html'">Calistenichs</button>
+      <button onclick="window.location.href='musica.html'">Musica</button>
+      <button onclick="window.location.href='automobili.html'">Automobili</button>
+      <button onclick="window.location.href='cibo.html'">Cibo</button>
+      <button class="active" onclick="window.location.href='contatti.html'">Contattami</button>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <article>
+    <h2>Contattami</h2>
+    <p>
+      Se vuoi metterti in contatto con me per informazioni contattami inserendo le tue informazioni qu sotto. Si accettano anche bonifici bancari
+    </p>
+
+    <form>
+      <label for="name">Nome:</label>
+      <input type="text" id="name" name="name" placeholder="Il tuo nome" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="La tua email" required>
+
+      <label for="message">Messaggio:</label>
+      <textarea id="message" name="message" rows="5" placeholder="Scrivi qui il tuo messaggio..." required></textarea>
+
+      <button type="submit">Invia</button>
+    </form>
+  </article>
+
+  <aside>
+    <img src="lombardo-geosystems.it-mappa-Brescia.png" alt="Mappa">
+    <p>Mi trovi a Brescia, ma sono sempre disponibile online!</p>
+  </aside>
+</main>
+
+<footer>
+  <p>© 2025 Pietro Gardani - Tutti i diritti riservati</p>
+</footer>
+
+</body>
+</html>
