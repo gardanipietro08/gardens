@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pietro Gardani - Pagina Personale</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f8f9fa;
+      color: #202122;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #ffffff;
+      border-bottom: 1px solid #a2a9b1;
+      padding: 20px 0 0 0;
+    }
+
+    header h1 {
+      max-width: 1000px;
+      margin: 0 auto 15px auto; 
+      font-size: 2em;
+      color: #000;
+      padding-left: 10px; 
+    }
+
+    nav {
+      background-color: #fff;
+      border-top: 1px solid #a2a9b1;
+      padding: 10px 0;
+    }
+
+    .nav-container {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: flex;
+      gap: 10px;
+      padding: 0 10px;
+    }
+
+    .nav-container button {
+      background-color: #ffffff;
+      border: 1px solid #a2a9b1;
+      border-radius: 5px;
+      padding: 8px 15px;
+      font-size: 0.95em;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      color: #202122;
+    }
+
+    .nav-container button:hover {
+      transform: scale(1.08);
+      background-color: #e9ecef;
+    }
+
+    .nav-container button:active {
+      transform: scale(1.02);
+      background-color: #dfe2e5;
+    }
+
+    button.active {
+  background-color: #e0e0e0;
+  border: 1px solid #bbb;
+  font-weight: normal;
+    }
+
+    main {
+      display: flex;
+      max-width: 1000px;
+      margin: 20px auto 80px auto;
+      gap: 20px;
+      padding: 0 10px;
+    }
+
+    article {
+      flex: 3;
+      background-color: #f8f9fa;
+      padding: 10px;
+    }
+
+    aside {
+      flex: 1;
+      background-color: #fff;
+      border: 1px solid #a2a9b1;
+      border-radius: 5px;
+      padding: 10px;
+      font-size: 0.9em;
+      height: fit-content;
+    }
+
+    aside img {
+      width: 100%;
+      border-radius: 5px;
+      margin-bottom: 10px;
+    }
+
+    aside p {
+      margin: 6px 0;
+      padding-bottom: 6px;
+      border-bottom: 1px solid #a2a9b1; 
+    }
+
+    aside p:last-child {
+      border-bottom: none;
+    }
+
+    h2 {
+      border-bottom: 1px solid #a2a9b1;
+      padding-bottom: 5px;
+    }
+
+    p {
+      text-align: justify;
+      line-height: 1.6; 
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.8em;
+      color: #555;
+      padding: 20px;
+      border-top: 1px solid #a2a9b1;
+      background-color: #fff;
+    }
+    .tooltip {
+  position: relative;
+  cursor: help;
+  font-style: italic;
+}
+
+.tooltip .tooltiptext {
+  visibility: hidden;
+  width: 160px;
+  background-color: #6c6b6b;
+  color: #fff;
+  text-align: center;
+  border-radius: 6px;
+  padding: 6px;
+  position: absolute;
+  z-index: 1;
+  bottom: 125%;
+  left: 50%;
+  transform: translateX(-50%);
+  opacity: 0;
+  transition: opacity 0.3s;
+  font-size: 13px;
+}
+
+.tooltip:hover .tooltiptext {
+  visibility: visible;
+  opacity: 1;
+}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Pietro</h1>
+  <nav>
+    <div class="nav-container">
+      <button class="active" onclick="window.location.href='paginaweb.html'">Pagina principale</button>
+      <button onclick="window.location.href='calistenichs.html'">Calistenichs</button>
+      <button onclick="window.location.href='musica.html'">Musica</button>
+      <button onclick="window.location.href='automobili.html'">Automobili</button>
+      <button onclick="window.location.href='cibo.html'">Cibo</button>
+      <button onclick="window.location.href='contatti.html'">Contattami</button>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <article>
+    <h2>Biografia</h2>
+    <p>
+      <strong>Pietro</strong> nato a nel 2008, è uno studente italiano che frequenta <em>una scuola</em>, uno degli istituti tecnici più noti della città. Attualmente ha 17 anni e ha scelto l’indirizzo <strong>informatica</strong>, spinto da una forte curiosità verso il mondo della tecnologia e dalla voglia di imparare a programmare. 
+      Momentaneamente non sa ancora programmare, ma un giorno spera di diventare un grande programmatore.
+    </p>
+
+    <h2>Interessi e passioni</h2>
+    <p>
+      Pietro pratica <strong>calisthenics</strong>, uno sport basato sull’allenamento a corpo libero. Questa disciplina lo affascina perché unisce forza, <strong>equilibrio</strong> e concentrazione. 
+      Gli piace superare i propri limiti e vedere i progressi frutto della costanza. La definizione di Calisthenics preferisce definirlo come uno sport che lega <strong>mente</strong> e <strong>corpo</strong> tra di loro per sviluppare autocontrollo e disciplina, essenziali
+      non solo nella dispilina che pratica, ma nella vita di tutti i giorni. Un altro interesse del medesimo sono i <strong>soldi</strong>, perchè secondo lui non c'è frase più vera di <em>"La felicità non nasce dai soldi in sé, ma dalla tranquillità e dalle opportunità che essi possono garantire."</em>. 
+    </p>
+    <p>
+      Un'altra passione, forse la più grande, di Pietro sono le macchine. Sin da bambino ha sempre avuto l'attrazione per quelle che da piccolo definiva "macchine veloci". Adesso ha diversi marchi automobilistici preferiti ad esempio: <strong>Lamborghini</strong>, <strong>Ferrari</strong>, <strong>Bugatti</strong>, 
+      ma in particolare trova molto eleganti e affascinanti alcune case inglesi come <strong>Aston Martin</strong> e <strong>Rolls Royce</strong>. Ovviamente in futuro spera di avere un modello per ognuna di queste case 
+      automobilistiche.
+    </p>
+
+    <h2>Curiosità</h2>
+    <p>
+      Pietro ama anche la <strong>musica</strong>, in particolare il <em>rap</em> e l’<em>hip hop</em>. Ascolta soprattutto artisti internazionali, sia molto noti come <strong>Drake</strong>, <strong>Travis Scott</strong>, 
+      ma anche meno conosciuti come <strong>Pop Smoke</strong>, oppure artisti italiani: dipende dalle situazioni, 
+      dal <span class="tooltip">mood
+      <span class="tooltiptext">Stato d’animo</span>
+      </span> quando trova testi che lo colpiscono come <strong>Capo Plaza</strong> .
+    </p>
+    <p>
+      Pietro è un tifoso della <strong>Juventus</strong>, squadra che segue fin da bambino grazie alla passione trasmessa dalla famiglia. Oltre a questo, gli piace <strong>mangiare bene</strong>, provare cibi nuovi e uscire con i suoi <strong>amici</strong> per rilassarsi dopo lo studio o gli allenamenti.
+    </p>
+    <p>
+      Pietro, inoltre ama, come già detto, anche <strong>mangiare</strong>, perchè crede che sia uno dei piaceri della vita. Il suo cibo preferito è la <strong>pizza</strong>, non ha un gusto preferito in particolare, ma gli piace la pizza napoletana, quella col cornicione alto e molto farcita.
+    </p>
+    <p>
+      A Pietro piace molto anche <strong>viaggiare</strong>, le mete dei suoi sogni sono diverse perchè non riesce a decidere
+      quale delle tante sia la più bella, ma gli piacerebbe andare in <strong>Brasile</strong> per vedere più da vicino come crescono i più grandi talenti del calcio, <strong>Londra</strong>, <strong>Alaska</strong> per vedere almeno una volta nella vita l'aurora boreale e infine
+      <span class="tooltip">NYC
+      <span class="tooltiptext">New York City</span>
+      </span> perchè ascoltando rap americano vorrebbe vedere dove sono cresciuti e vissuti i suoi artisti preferiti.
+    </p>     
+  </article>
+
+  <aside>
+    <h3>Informazioni</h3>
+    <img src="ChatGPT Image 6 nov 2025, 20_17_13.png" alt="Pietro Gardani">
+    <p><strong>Nome:</strong> Pietro Gardani</p>
+    <p><strong>Data di nascita:</strong> 02/11/2008</p>
+    <p><strong>Età:</strong> 17 anni</p>
+    <p><strong>Scuola:</strong> ITIS Castelli, Brescia</p>
+    <p><strong>Indirizzo di studi:</strong> Informatica</p>
+    <p><strong>Sport:</strong> Calisthenics</p>
+    <p><strong>Musica preferita:</strong> Rap / Hip Hop</p>
+    <p><strong>Cibo preferito:</strong> Pizza</p>
+  </aside>
+</main>
+
+<footer>
+  © 2025 - Pagina personale di Pietro Gardani | Stile ispirato a Wikipedia
+</footer>
+
+</body>
+</html>
